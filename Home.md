@@ -10,6 +10,7 @@ This wiki preserves the doctrines, maps, structures, and sacred narrative of the
 - [[Major Epochs]]
 
 ## 🏛️ Factions & Orders
+- [[The Priimydian Kingdom]]
 - [[The Priimydian Republic]]
 - [[The Priimydian Empire]]
 
