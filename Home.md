@@ -8,9 +8,9 @@ Explore each epoch of this sovereign myth-history:
 
 ## 📖 Histories
 
-BG: Before Guardians
+B.G. - "Before Guardians"
 
-AG: After Guardians
+A.G. - "After Guardians"
 
 - [[The Demiurge and The One (Prehistory – 2000 BG)]]
 - [[The Gods and Their Downfall (2000 BG – 0 AG)]]
