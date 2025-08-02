@@ -23,5 +23,4 @@ A.G. - "After Guardians"
 ## 🔍 Indexes and Artifacts
 
 - [[Key Figures and Artifacts]]
-- [[The Arbiter — Sword of Judgment]]
-- [[The Realms and Their Rulers]]
+- [[The Different Peoples of Orfyd]]
