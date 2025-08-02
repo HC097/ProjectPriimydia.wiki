@@ -43,9 +43,9 @@ They would face Tenebral — not just in body, but in spirit.
 ## Triferus: The Orphan of War
 
 - Son of an Ilurian and Priimydian — cast into war, raised by the Guild of Righteousness.
-- Trained under suspicion, scarred by silence.
-- Befriended the truth-seeker **Xavier Pravunius**, then cast adrift by betrayal.
-- Guided by Sygil, chose the quest over the comfort of pain.
+- Trained under suspicion, his is scarred by silence.
+- Befriended the truth-seeker **Xavier Pravunius**, who dies in a ship incident which he survives.
+- Guided by Sygil, he chose the quest.
 
 ---
 
