@@ -1,6 +1,6 @@
 # 📘 The Codex of Priimydica
 
-Welcome to the official world archive of Priimydica — a continent of councils, empires, rites, and memory.  
+Welcome to the official world archive of Priimydica — a vault of councils, empires, rites, and memory.  
 This wiki preserves the doctrines, maps, structures, and sacred narrative of the world.
 
 ---
