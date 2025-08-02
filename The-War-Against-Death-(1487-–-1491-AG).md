@@ -4,7 +4,7 @@ With Iluria subdued, the Priimydian Empire cast its gaze outward — and met som
 
 ## Shadows in Cenedia
 
-- In the forests and ruins beyond Cenedia, rumors grew:
+- In the forests and ruins beyond Cenedia (Cinidia), rumors grew:
   - **Tenebral** — a beast, a void, a philosophy incarnate.
   - He was the **Avatar of Overis**, reborn from pain and obsessed with the abolition of suffering.
 
@@ -43,7 +43,7 @@ They would face Tenebral — not just in body, but in spirit.
 ## Triferus: The Orphan of War
 
 - Son of an Ilurian and Priimydian who die in the plague — cast into war, raised by the Guild of Righteousness.
-- Trained under suspicion, his is scarred by silence.
+- Trained under suspicion, he is scarred by silence.
 - Befriended the truth-seeker **Xavier Pravunius**, who dies in a ship incident which he survives.
 - Guided by Sygil, he chose the quest.
 
@@ -59,7 +59,7 @@ They would face Tenebral — not just in body, but in spirit.
 
 - They face their fears, confront illusions, and wield sacred weapons:
   - **The Arbiter**
-  - **Sychurel spears**
+  - **A Sychurel Spear**
   - **Memory itself**
 
 ---
@@ -88,5 +88,5 @@ They would face Tenebral — not just in body, but in spirit.
 
 - Heron vanished.
 - Sygil faded.
-- The flame passed to Noman and Triferus — not to rule, but to remember.
+- Noman and Triferus remain to see the fate of Orfyd unfold.
 
