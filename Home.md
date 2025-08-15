@@ -98,5 +98,5 @@
 
 ## 9. Hyper-Genre Structure
 - **Volume I – [Fantasy Epic](Fantasy-Epic)** – Creation myths, divine wars, magical realms.
-- **Volume II – [Science Fantasy / Superhero](Science-Fantasy-Superhero)** – Industrial warfare, political intrigue, superhuman drama.
+- **Volume II – [Science Fantasy / Superhero](Science-Fantasy-Superhero)** – Industrial warfare, political intrigue, superhuman drama, artificial intelligence.
 - **Volume III – [Science Fiction](Science-Fiction)** – Interstellar policy, alien contact doctrine, post-heroic governance.
