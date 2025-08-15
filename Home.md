@@ -35,9 +35,9 @@
 - Effulum – Magic-absorbing metal, brittle with overuse.
 - Sychurel – Heavy, magic-deflecting armor metal.
 - Priimydian Dreadnoughts – Naval dominance.
-- Monunarian War Technology – Armored landships, giant artillery, Great Predicting Machine.
-- Indivisibles – Atomic weapons reverse-engineered from Monunarian research.
-- Flying Warships & Jets – Priimydian aerial supremacy.
+- Monunarian War Technology – Armored landships, giant artillery, Great Predicting Machine (theoretical).
+- Divisibility Device – Atomic weapons reverse-engineered from Monunarian research.
+- Flying Warships & Jets – Monunarian and Priimydian aerial doctrines.
 
 ---
 
