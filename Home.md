@@ -4,7 +4,7 @@
 
 ## 1. Cosmology & Creation
 - **The One** – Transcendent, eternal source of all life and magic; origin of soul and reality.
-- **The Demiurge** – Shaped order from The One’s chaos; created the physical universe and the Priimydians.
+- **The Demiurge** – Shaped order from The One’s abstractions; created the physical universe and the Priimydians.
 - **Main Descendants of The One** – Priotheer and divine beings who act as natural conduits of The One’s magic.
 - **Realms**  
   - **Isfyd** – Infernal realm (ruled by Isgrine).  
